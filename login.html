@@ -1,0 +1,35 @@
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo"><a href="index.html">ShopEase</a></div>
+    <div class="login" id="loginNav" style="position: absolute; top: 20px; right: 30px;">
+        <a href="login.html" style="color: white;">Login</a>
+    </div>
+</header>
+
+<main>
+    <section class="login-form">
+        <h2>Login to ShopEase</h2>
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <input type="password" id="password" placeholder="Enter password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p id="loginMessage"></p>
+        <div style="margin-top: 20px; font-size: 14px; color: #7f8c8d;">
+            <p>💡 Enter <strong>ANY</strong> email and password</p>
+        </div>
+    </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

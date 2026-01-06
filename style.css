@@ -1,0 +1,411 @@
+
+ * { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif; 
+}
+
+body { 
+    background: linear-gradient(135deg, #cdeaee, #f8f9fa); 
+}
+
+header {
+    background: linear-gradient(135deg, rgb(9, 165, 157), rgb(0, 140, 135));
+    padding: 20px 30px;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: sticky; 
+    top: 0; 
+    z-index: 1000;
+}
+
+header .logo a { 
+    text-decoration: none; 
+    font-size: 28px; 
+    font-weight: bold; 
+    color: white; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header nav { 
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+}
+
+header nav input { 
+    padding: 12px 16px; 
+    border: none;
+    border-radius: 25px;
+    width: 300px;
+    font-size: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+header nav a { 
+    text-decoration: none; 
+    color: white; 
+    font-weight: bold; 
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+header nav a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.category-section { 
+    margin: 40px 20px; 
+}
+
+.category-title { 
+    margin: 20px 0;
+    font-size: 28px; 
+    color: #2c3e50; 
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.category-section .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px; 
+    padding: 20px;
+}
+
+.product-card {
+    background: rgba(255,255,255,0.9);
+    padding: 20px; 
+    border-radius: 20px;
+    text-align: center; 
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    display: flex; 
+    flex-direction: column;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.product-image {
+    font-size: 64px;
+    margin-bottom: 15px;
+    padding: 20px;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 20px;
+    box-shadow: inset 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-card h3 { 
+    font-size: 16px; 
+    font-weight: 600;
+    margin: 10px 0; 
+    color: #2c3e50;
+    flex-grow: 1;
+}
+
+.product-card p { 
+    font-size: 20px;
+    font-weight: bold; 
+    color: #27ae60;
+    margin: 10px 0; 
+}
+
+.product-card button, .detail-btn {
+    padding: 12px 20px; 
+    background: linear-gradient(135deg, rgb(9, 165, 157), rgb(0, 140, 135));
+    color: #fff;
+    border: none; 
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+.detail-btn {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.product-card button:hover, .detail-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(9,165,157,0.4);
+}
+
+/* Product Detail */
+.product-detail {
+    max-width: 900px; 
+    margin: 40px auto;
+    background: rgba(255,255,255,0.95); 
+    padding: 30px; 
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 30px;
+    backdrop-filter: blur(15px);
+}
+
+.product-image-large {
+    font-size: 120px;
+    padding: 40px;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 25px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    flex: 1 1 350px;
+}
+
+.product-detail div { 
+    flex: 2 1 400px;
+}
+
+.product-detail h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.product-detail p {
+    font-size: 16px;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #95a5a6, #7f8c8d);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+/* Cart Styles */
+.cart-items { 
+    max-width: 900px; 
+    margin: 30px auto; 
+}
+
+.cart-item {
+    background: rgba(255,255,255,0.95);
+    padding: 20px; 
+    margin-bottom: 15px;
+    display: flex; 
+    align-items: center; 
+    gap: 20px;
+    border-radius: 20px; 
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.cart-image {
+    font-size: 48px;
+    padding: 15px;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 15px;
+}
+
+.cart-item-details {
+    flex: 1;
+}
+
+.cart-item-details div:first-child {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.cart-item-details div:last-child {
+    font-size: 20px;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+.cart-summary {
+    max-width: 700px; 
+    margin: 30px auto; 
+    background: rgba(255,255,255,0.95);
+    padding: 25px; 
+    border-radius: 20px; 
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+}
+
+.cart-summary div {
+    font-size: 24px;
+    font-weight: bold;
+    color: #27ae60;
+    margin-bottom: 20px;
+}
+
+.cart-summary button {
+    padding: 15px 30px; 
+    background: linear-gradient(135deg, #27ae60, #219a52);
+    color: #fff; 
+    border: none; 
+    border-radius: 30px; 
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Login */
+.login-form {
+    max-width: 450px; 
+    margin: 80px auto; 
+    background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(248,249,250,0.9));
+    padding: 40px; 
+    border-radius: 25px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.2); 
+    text-align: center;
+    backdrop-filter: blur(20px);
+}
+
+.login-form h2 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.login-form input { 
+    width: 100%; 
+    padding: 15px; 
+    margin: 15px 0; 
+    border: 2px solid #e9ecef;
+    border-radius: 15px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: rgb(9, 165, 157);
+    box-shadow: 0 0 0 3px rgba(9,165,157,0.1);
+}
+
+.login-form button { 
+    width: 100%;
+    padding: 15px; 
+    background: linear-gradient(135deg, rgb(9, 165, 157), rgb(0, 140, 135));
+    color: #fff; 
+    border: none; 
+    border-radius: 15px; 
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    header nav input {
+        width: 200px;
+    }
+    
+    .category-section .products {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 15px;
+    }
+    
+    .product-detail {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    header nav input {
+        width: 100%;
+    }
+}
+.product-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.product-img-large {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.cart-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.login-form { 
+            max-width: 450px; 
+            margin: 80px auto; 
+            padding: 40px; 
+            background: rgba(255,255,255,0.95); 
+            border-radius: 25px; 
+            box-shadow: 0 15px 50px rgba(0,0,0,0.2); 
+            text-align: center; 
+        }
+.login-form h2 { 
+    color: #2c3e50; 
+    margin-bottom: 30px; 
+    font-size: 28px;
+ }
+.login-form input { 
+            width: 100%; 
+            padding: 15px; 
+            margin: 15px 0; 
+            border: 2px solid #e9ecef; 
+            border-radius: 15px; 
+            font-size: 16px; 
+            box-sizing: border-box; 
+        }
+.login-form input:focus { 
+    outline: none; 
+    border-color: rgb(9,165,157); 
+}
+.login-form button { 
+        width: 100%; 
+        padding: 15px; 
+        background: linear-gradient(135deg, rgb(9,165,157), rgb(0,140,135)); 
+        color: #fff; 
+        border: none; 
+        border-radius: 15px; 
+        cursor: pointer; 
+        font-size: 18px; 
+        font-weight: 600; 
+        }
+#loginMessage { 
+    margin: 15px 0; 
+    font-weight: 500; 
+    color: #e74c3c; 
+    min-height: 20px; 
+}

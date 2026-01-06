@@ -1,0 +1,35 @@
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PickIt</title>
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo"><a href="index.html">PickIt</a></div>
+    <nav>
+        <div class="cart"><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></div>
+        <div class="login" id="loginNav"><a href="login.html">Login</a></div>
+    </nav>
+</header>
+
+<main>
+    <section id="product-detail" class="product-detail">
+        After login Product details will load here dynamically 
+    </section>
+</main>
+
+<script src="script.js"></script>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const pid = params.get('id');
+    if (pid) loadProductDetail(pid);
+</script>
+</body>
+</html>
+
